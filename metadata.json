@@ -1,0 +1,6 @@
+{
+  "name": "Sargam MIDI",
+  "description": "Polyphonic MIDI studio, step sequencer, Web Audio synthesizer, and Standard MIDI File (.mid) workstation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
